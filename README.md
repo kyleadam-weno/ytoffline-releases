@@ -1,6 +1,9 @@
 # YT Offline (Android)
 
-Download the app: **[latest release](https://github.com/kyleadam-weno/ytoffline-releases/releases/latest)** → tap `ytoffline-v….apk` under **Assets**.
+**Download the app:**
+
+- **Direct download (v1.3):** https://github.com/kyleadam-weno/ytoffline-releases/releases/download/v1.3/ytoffline-v1.3.apk
+- **Latest release page:** https://github.com/kyleadam-weno/ytoffline-releases/releases/latest (tap `ytoffline-v….apk` under **Assets**)
 
 An Android app to search YouTube, stream videos, download them, and watch them offline.
 
@@ -12,7 +15,7 @@ An Android app to search YouTube, stream videos, download them, and watch them o
 
 ## Install
 
-1. Open the [latest release](https://github.com/kyleadam-weno/ytoffline-releases/releases/latest) on your phone and tap the `.apk` file under **Assets**.
+1. On your phone, tap the direct download link above. Or open the [latest release](https://github.com/kyleadam-weno/ytoffline-releases/releases/latest) and tap the `.apk` file under **Assets**.
 2. Open the downloaded file. If Android says your browser isn't allowed to install apps, tap **Settings**, turn on **Allow from this source**, and go back.
 3. Tap **Install**. If Play Protect warns about an unknown app, tap **More details › Install anyway**. The app isn't from the Play Store, so this warning is expected.
 
