@@ -2,7 +2,7 @@
 
 **Download the app:**
 
-- **Direct download (v1.4):** https://github.com/kyleadam-weno/ytoffline-releases/releases/download/v1.4/ytoffline-v1.4.apk
+- **Direct download (v1.5):** https://github.com/kyleadam-weno/ytoffline-releases/releases/download/v1.5/ytoffline-v1.5.apk
 - **Latest release page:** https://github.com/kyleadam-weno/ytoffline-releases/releases/latest (tap `ytoffline-v….apk` under **Assets**)
 
 An Android app to search YouTube, stream videos, download them, and watch them offline.
